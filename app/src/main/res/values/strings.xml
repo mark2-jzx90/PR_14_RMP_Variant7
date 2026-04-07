@@ -1,0 +1,30 @@
+<resources>
+    <string name="createalarm">Создать будильник</string>
+    <string name="app_name">Variant 7_Zuev</string>
+    <string name="alarm">Добавить будильник</string>
+    <string name="time1">16:30</string>
+    <string name="time2">14.01.2021</string>
+    <string name="text1">Повторять каждый</string>
+    <string name="Monday">Понедельник</string>
+    <string name="Tuesday">Вторник</string>
+    <string name="Wednesday">Среда</string>
+    <string name="Thursday">Четверг</string>
+    <string name="Friday">Пятница</string>
+    <string name="Saturday">Суббота</string>
+    <string name="Sunday">Воскресенье</string>
+    <string name="reedit">Изменить задачу</string>
+    <string name="text2">Заголовок задачи</string>
+    <string name="About">Описание задачи</string>
+    <string name="delete">Удалить задачу</string>
+    <string name="zapisat">Запсиать задачу</string>
+    <string name="Registartion">Регистрация</string>
+    <string name="User">Имя пользователя</string>
+    <string name="email">Адрес электронной почты</string>
+    <string name="Password">Пароль</string>
+    <string name="Settings">Настройки</string>
+    <string name="profuleuser">Профиль пользователя</string>
+    <string name="data">Дата и время</string>
+    <string name="sound">Настрйоки звука</string>
+    <string name="update">Проверить обновления</string>
+    <string name="arrow">></string>
+</resources>

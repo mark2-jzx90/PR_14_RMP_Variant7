@@ -1,0 +1,129 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/background"
+    android:orientation="vertical">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_margin="20sp"
+        android:text="@string/Settings"
+        android:textColor="@color/white"
+        android:textSize="25dp"
+        android:textStyle="bold"
+        android:id="@+id/aboba"
+        />
+    <ImageView
+        android:layout_width="56dp"
+        android:layout_height="56dp"
+        android:layout_row="0"
+        android:layout_toRightOf="@+id/aboba"
+        android:layout_column="2"
+        android:layout_marginTop="15dp"
+        android:layout_marginLeft="150dp"
+        android:src="@drawable/avatar" />
+
+
+    <TextView
+        android:id="@+id/user"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_below="@+id/aboba"
+        android:layout_marginTop="98dp"
+        android:text="@string/profuleuser"
+        android:textColor="@color/white"
+        android:textSize="25dp"
+        android:layout_marginLeft="35dp">
+    </TextView>
+    <TextView
+        android:id="@+id/arrow"
+        android:layout_marginTop="98dp"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_toRightOf="@+id/user"
+        android:layout_below="@+id/aboba"
+        android:text="@string/arrow"
+        android:textColor="@color/white"
+        android:textSize="25dp"
+        android:layout_marginLeft="40dp">
+    </TextView>
+
+    <TextView
+        android:id="@+id/user2"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_below="@+id/user"
+        android:layout_marginTop="20dp"
+        android:text="@string/data"
+        android:textColor="@color/white"
+        android:textSize="25dp"
+        android:layout_marginLeft="35dp">
+    </TextView>
+    <TextView
+        android:id="@+id/arrow2"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_below="@+id/arrow"
+        android:layout_toRightOf="@+id/user2"
+        android:layout_marginTop="20dp"
+        android:text="@string/arrow"
+        android:textColor="@color/white"
+        android:textSize="25dp"
+        android:layout_marginLeft="160dp">
+    </TextView>
+
+
+
+    <TextView
+        android:id="@+id/user3"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_below="@+id/user2"
+        android:layout_marginTop="20dp"
+        android:text="@string/sound"
+        android:textColor="@color/white"
+        android:textSize="25dp"
+        android:layout_marginLeft="35dp">
+    </TextView>
+    <TextView
+        android:id="@id/arrow3"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_below="@+id/arrow2"
+        android:layout_toRightOf="@+id/user3"
+        android:layout_marginTop="20dp"
+        android:text="@string/arrow"
+        android:textColor="@color/white"
+        android:textSize="25dp"
+        android:layout_marginLeft="118dp">
+    </TextView>
+
+
+
+    <TextView
+        android:id="@+id/user4"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_below="@+id/user3"
+        android:layout_marginTop="20dp"
+        android:text="@string/update"
+        android:textColor="@color/white"
+        android:textSize="25dp"
+        android:layout_marginLeft="35dp">
+    </TextView>
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_below="@+id/arrow3"
+        android:layout_toRightOf="@+id/user4"
+        android:layout_marginTop="20dp"
+        android:text="@string/arrow"
+        android:textColor="@color/white"
+        android:textSize="25dp"
+        android:layout_marginLeft="42dp">
+    </TextView>
+
+
+</RelativeLayout>
